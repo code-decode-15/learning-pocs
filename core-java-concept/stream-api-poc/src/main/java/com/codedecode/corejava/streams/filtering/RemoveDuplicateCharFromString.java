@@ -1,4 +1,4 @@
-package org.example.streams.filtering;
+package com.codedecode.corejava.streams.filtering;
 
 import java.util.HashSet;
 import java.util.List;
