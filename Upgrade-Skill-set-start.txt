@@ -1,0 +1,96 @@
+***************************** Study / Upgrade Skill set start ****************************
+---------------GCP-----------
+GCP : Account created on 10th Oct 2025
+Email : sashu2752@gmail.com
+Used CITI Card 
+-----------------MYSQL workBeanch / server -------
+userame : root
+pw : Accolades@16*
+port : 3306
+
+https://www.youtube.com/watch?v=RXeYSE7gB4s
+-------------Azur ------------------------
+TechM New PW : Mongodb@1234
+TechM Laptop pass : e@E6!b7Y
+------------Ubuntu ------------------
+username : ashus
+pw: Khatu@123
+------------Docker basic details------------
+DockerID : Ashu16
+Email Id /Username: ashu16.sh@gmail.com
+PW : Khatu@123
+------------uDemy--------------------------
+Email : ashu16.sh@gmail.com
+pw: Can.pan@123
+
+Discord:
+Username : ashu_59913/ashu16.sh@gmail.com
+PW : Can.pan@123
+
+------------Git oldone ---------
+Un : ashusharma_16@hotmail.com   created on 16th June 2020
+PW: Accolades@16* 
+AshuSharma16
+
+git config --global user.email ashu16.sh@gmail.com
+UN : ashu16.sh@gmail.com
+PW: Accolades@16*
+Asharma534
+-----------GIT old-2 Working --------------
+Email  : sashu2752@gmail.com 
+passKey :4330
+
+Usrname : AshuS156
+Password : Accolades@16*
+
+------------------Git Today all work -------------
+
+Uname :code-decode-15
+PW: Can.pan@123 
+Email :  codedecode1356@gmail.com /Can.pan@123 
+
+git checkout develop
+Make changes:
+git add .
+git commit -m "Added stream examples"
+git push
+
+When a topic is complete:
+git checkout master
+git merge develop
+git push
+
+Next step : 
+git push -u origin develop
+
+git checkout master
+
+git pull origin master
+
+git merge develop
+
+git push origin master
+
+git config --global user.name "code-decode-15"
+
+git config --global user.email "codedecode1356@gmail.com"
+
+git config --global user.name
+git config --global user.email
+----------------How to chnage Github  Author/username-------
+git config --global user.name AshuS156
+git config --global user.email sashu2752@gmail.com
+
+Below work properly
+If the IDE keeps logging into the old account automatically, you may need to clear the cached credentials manually:
+Windows: Delete the apps.json file in C:\Users\<username>\AppData\Local\github-copilot\.
+------------------push issue  -----------------------
+
+git remote add main https://github.com/AshuS156/handson-poc-with-jpa.git 
+
+git push https://github.com/AshuS156/handson-poc-with-jpa.git main
+
+--------------------postman login------------------------
+ashu16.sh@gmail/Importantrest@16*
+
+***************************** Study / Upgrade Skill set End *****************************
