@@ -1,2 +1,3 @@
 GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+stream-api-poc,com.codedecode.corejava,MainApplication,9,0,0,0,4,0,2,0,2,0
 stream-api-poc,com.codedecode.corejava.streams.filtering,RemoveDuplicateCharFromString,127,0,6,0,22,0,13,0,10,0
