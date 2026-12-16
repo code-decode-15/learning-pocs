@@ -25,3 +25,4 @@ Repository for learning:
 - Maven Build
 - Artifact Upload
 - JaCoCo Code Coverage
+test 
