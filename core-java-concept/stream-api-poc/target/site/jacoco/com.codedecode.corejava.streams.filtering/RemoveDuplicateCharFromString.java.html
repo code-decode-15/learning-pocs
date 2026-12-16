@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>RemoveDuplicateCharFromString.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">stream-api-poc</a> &gt; <a href="index.source.html" class="el_package">com.codedecode.corejava.streams.filtering</a> &gt; <span class="el_source">RemoveDuplicateCharFromString.java</span></div><h1>RemoveDuplicateCharFromString.java</h1><pre class="source lang-java linenums">package com.codedecode.corejava.streams.filtering;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+<span class="nc" id="L9">public class RemoveDuplicateCharFromString{</span>
+
+    public static void main(String[] args){
+
+        //1. Using HashSet to find duplicate characters in a string
+<span class="nc" id="L14">        HashSet&lt;Character&gt; set = new HashSet&lt;&gt;();</span>
+<span class="nc" id="L15">        String str = &quot;ashusharma&quot;;</span>
+<span class="nc" id="L16">       final Set&lt;Character&gt; collect = str.chars().mapToObj(c -&gt; (char) c)</span>
+<span class="nc bnc" id="L17" title="All 2 branches missed.">                .filter(a -&gt; !set.add(a))</span>
+<span class="nc" id="L18">                .collect(Collectors.toSet());</span>
+<span class="nc" id="L19">        System.out.printf(&quot;Hasset is: %s\n&quot;, set);</span>
+<span class="nc" id="L20">        System.out.println(&quot;Duplicate characters in the string are: &quot; + collect);</span>
+        /*final List&lt;Character&gt; list = str.chars().mapToObj(c -&gt; (char) c)
+                .filter(a -&gt; !set.add(a))
+                .collect(Collectors.toList());
+        System.out.printf(&quot;Duplicate characters in the string are: %s&quot;, list);
+        //Duplicate characters in the string are: [s, h, a, a]*/
+
+        // 2. using Collectors.groupingBy() method to find duplicate characters in a string
+<span class="nc" id="L28">        final List&lt;Character&gt; collect1 = str.chars().mapToObj(c -&gt; (char) c)</span>
+<span class="nc" id="L29">                .collect(Collectors.groupingBy(c -&gt; c, Collectors.counting()))</span>
+<span class="nc" id="L30">                .entrySet().stream()</span>
+<span class="nc bnc" id="L31" title="All 2 branches missed.">                .filter(entry -&gt; entry.getValue() &gt; 1)</span>
+<span class="nc" id="L32">                .map(entry -&gt; entry.getKey())</span>
+<span class="nc" id="L33">                .collect(Collectors.toList());</span>
+<span class="nc" id="L34">        System.out.println(&quot;Duplicate characters using Collectors.groupingBy() method in the string are: &quot; + collect1);</span>
+
+      //3. Using Collectors.groupingBy() method to find duplicate characters in a string with count
+<span class="nc" id="L37">        str.chars().mapToObj(c -&gt; (char) c)</span>
+<span class="nc" id="L38">                .collect(Collectors.groupingBy(Function.identity(),Collectors.counting()))</span>
+<span class="nc" id="L39">                .entrySet().stream().forEach(entry -&gt; {</span>
+<span class="nc bnc" id="L40" title="All 2 branches missed.">                    if(entry.getValue() &gt; 1){</span>
+<span class="nc" id="L41">                        System.out.println(&quot;Duplicate character: &quot; + entry.getKey() + &quot; Count: &quot; + entry.getValue());</span>
+                    }
+<span class="nc" id="L43">                });</span>
+<span class="nc" id="L44">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.10.202304240956</span></div></body></html>
