@@ -1,6 +1,6 @@
 package com.codedecode.corejava;
 
-import com.codedecode.corejava.streams.filtering.RemoveDuplicateCharFromString;
+import com.codedecode.corejava.streams.filtering.DuplicateOrOccurrence;
 
 public class MainApplication {
 
@@ -8,6 +8,6 @@ public class MainApplication {
 
         System.out.println("Running Stream Example");
 
-        RemoveDuplicateCharFromString.main(args);
+        DuplicateOrOccurrence.main(args);
     }
 }
