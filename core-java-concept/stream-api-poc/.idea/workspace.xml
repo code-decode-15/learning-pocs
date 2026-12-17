@@ -5,10 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="38822a0e-b9cd-43ce-8092-e48d41fa3bd5" name="Changes" comment="git commit - m &quot;Pusing working cicd&quot;">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codedecode/corejava/streams/filtering/NonRepeatedElement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Upgrade-Skill-set-start.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Upgrade-Skill-set-start.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../important-learning-docs/GitHub_CICD_Java_Maven_Setup_Guide.docx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../important-learning-docs/Java_CICD_Docker_10_Phase_Guide.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/codedecode/corejava/MainApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/codedecode/corejava/MainApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/codedecode/corejava/streams/filtering/RemoveDuplicateCharFromString.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/codedecode/corejava/streams/filtering/DuplicateOrOccurrence.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../important-learning-docs/GitHub_CICD_Java_Maven_Setup_Guide_v1.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../important-learning-docs/Java_CICD_Docker_10_Phase_Guide_v2.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../important-learning-docs/Java_CICD_Docker_Complete_Engineering_Log_final_v3.docx" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,18 +43,18 @@
     <option name="showLibraryContents" value="true" />
     <option name="showScratchesAndConsoles" value="false" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
@@ -59,7 +63,7 @@
       <recent name="com.codedecode.corejava.streams.filtering" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.FirstNonRepeatedElement">
     <configuration name="MainApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.codedecode.corejava.MainApplication" />
       <module name="stream-api-poc" />
@@ -73,8 +77,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="NonRepeatedElement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.codedecode.corejava.streams.filtering.NonRepeatedElement" />
+      <module name="stream-api-poc" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.codedecode.corejava.streams.filtering.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.FirstNonRepeatedElement" />
         <item itemvalue="Application.MainApplication" />
       </list>
     </recent_temporary>
